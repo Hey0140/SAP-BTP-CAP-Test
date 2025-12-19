@@ -1,0 +1,27 @@
+# Node
+node_modules/
+npm-debug.log*
+yarn-error.log*
+
+# CAP build output
+gen/
+dist/
+
+# Local env / secrets
+.env
+*.env
+default-env.json
+
+# DB / local artifacts
+*.sqlite
+*.db
+db.sqlite
+
+# OS / IDE
+.DS_Store
+.vscode/
+.idea/
+
+# MTA archives
+mta_archives/
+*.mtar
